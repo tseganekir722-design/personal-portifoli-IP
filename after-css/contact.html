@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Contact Me</h1>
+        <p>I would love to hear from you!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="skills.html">Skills</a>
+        <a href="project.html">Projects</a>
+        <a href="media.html">Media</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Fill Out the Form</h2>
+
+            <p>
+                If you have a question, a project idea, or want to work
+                with me, please complete the form below.
+            </p>
+
+            <form action="#" method="get">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required
+                        minlength="2">
+
+                    <label for="email">Email Address:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@email.com"
+                        required>
+
+                    <label for="phone">Phone Number:</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number">
+
+                    <label for="website">Your Website:</label>
+                    <input
+                        type="url"
+                        id="website"
+                        name="website"
+                        placeholder="https://example.com">
+
+                    <label for="birthdate">Date of Birth:</label>
+                    <input
+                        type="date"
+                        id="birthdate"
+                        name="birthdate">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Message Details</legend>
+
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">-- Select a subject --</option>
+                        <option value="project">Project Collaboration</option>
+                        <option value="question">General Question</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <p>How would you prefer me to respond?</p>
+
+                    <div class="choice-group">
+                        <input
+                            type="radio"
+                            id="email-response"
+                            name="response"
+                            value="email"
+                            required>
+                        <label for="email-response">Email</label>
+
+                        <input
+                            type="radio"
+                            id="phone-response"
+                            name="response"
+                            value="phone">
+                        <label for="phone-response">Phone</label>
+                    </div>
+
+                    <p>What are you interested in?</p>
+
+                    <div class="choice-group">
+                        <input
+                            type="checkbox"
+                            id="web"
+                            name="interest"
+                            value="web">
+                        <label for="web">Web Development</label>
+                    </div>
+
+                    <div class="choice-group">
+                        <input
+                            type="checkbox"
+                            id="app"
+                            name="interest"
+                            value="app">
+                        <label for="app">Application Development</label>
+                    </div>
+
+                    <div class="choice-group">
+                        <input
+                            type="checkbox"
+                            id="ai"
+                            name="interest"
+                            value="ai">
+                        <label for="ai">Artificial Intelligence</label>
+                    </div>
+
+                    <label for="message">Your Message:</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        minlength="10"
+                        maxlength="500"
+                        required></textarea>
+
+                    <label for="attachment">Attach a File (optional):</label>
+                    <input
+                        type="file"
+                        id="attachment"
+                        name="attachment">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <label for="rating">
+                        How would you rate my website? (1-10)
+                    </label>
+                    <input
+                        type="number"
+                        id="rating"
+                        name="rating"
+                        min="1"
+                        max="10">
+
+                    <label for="satisfaction">Your satisfaction:</label>
+                    <input
+                        type="range"
+                        id="satisfaction"
+                        name="satisfaction"
+                        min="0"
+                        max="100"
+                        value="50">
+
+                    <div class="choice-group">
+                        <input
+                            type="checkbox"
+                            id="agreement"
+                            name="agreement"
+                            value="yes"
+                            required>
+                        <label for="agreement">
+                            I confirm that the information I provided is accurate.
+                        </label>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Send Message</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tsega's Personal Website</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+</body>
+</html>
